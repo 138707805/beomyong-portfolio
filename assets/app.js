@@ -119,7 +119,7 @@
     copyBtn.addEventListener('click', function () {
       var url = window.location.href.split('#')[0];
       var done = function (ok) {
-        showToast(ok ? '링크를 복사했어요' : '복사에 실패했어요. 주소창의 URL을 복사해 주세요');
+        showToast(ok ? '링크를 복사했어요' : '복사에 실패했어요. 브라우저의 URL을 복사해 주세요');
       };
       if (navigator.clipboard && window.isSecureContext) {
         navigator.clipboard.writeText(url).then(function () { done(true); }, function () {
