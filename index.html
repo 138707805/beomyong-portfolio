@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이범용 · Beomyong Lee — AI Agent &amp; Full-Stack Builder</title>
+  <meta name="description" content="물리학에서 시작해 실제로 동작하는 AI 에이전트·데이터 분석·웹앱(PWA)을 만드는 이범용의 포트폴리오. 라이브 데모 8개와 문제 해결 케이스 스터디를 담았습니다.">
+  <meta name="author" content="Beomyong Lee (이범용)">
+  <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://beomyong-portfolio.pages.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Beomyong Lee · Portfolio">
+  <meta property="og:title" content="이범용 · Beomyong Lee — AI Agent &amp; Full-Stack Builder">
+  <meta property="og:description" content="물리학에서 시작해 실제로 동작하는 AI 에이전트·데이터 분석·웹앱(PWA)을 만듭니다. 라이브 데모 8개와 케이스 스터디.">
+  <meta property="og:url" content="https://beomyong-portfolio.pages.dev/">
+  <meta property="og:image" content="https://beomyong-portfolio.pages.dev/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="이범용 · Beomyong Lee — AI Agent &amp; Full-Stack Builder">
+  <meta name="twitter:description" content="물리학에서 시작해 실제로 동작하는 AI 에이전트·데이터 분석·웹앱(PWA)을 만듭니다.">
+  <meta name="twitter:image" content="https://beomyong-portfolio.pages.dev/og.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('bp-theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "이범용",
+    "alternateName": "Beomyong Lee",
+    "url": "https://beomyong-portfolio.pages.dev/",
+    "email": "mailto:lby76027108@gmail.com",
+    "sameAs": ["https://github.com/138707805"],
+    "jobTitle": "AI Agent & Full-Stack Builder",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "명지대학교" },
+    "knowsAbout": ["AI Agents", "LLM Applications", "Data Analysis", "Full-Stack Web", "Progressive Web Apps"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="이범용 포트폴리오 처음으로">
+        <span class="brand-mark" aria-hidden="true">BL</span>
+        <span class="brand-text">
+          <strong>이범용</strong>
+          <span>Beomyong Lee</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="주요 섹션">
+        <ul>
+          <li><a href="#about">소개</a></li>
+          <li><a href="#skills">역량</a></li>
+          <li><a href="#projects">프로젝트</a></li>
+          <li><a href="#cases">케이스 스터디</a></li>
+          <li><a href="#contests">공모전</a></li>
+          <li><a href="#contact">연락</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="다크 모드로 전환" aria-pressed="false">
+          <svg class="i-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="i-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="btn btn-secondary btn-sm no-print" type="button" data-action="print">PDF 저장</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Portfolio · 2026</p>
+            <h1 id="hero-title">물리학에서 시작해,<br>실제로 동작하는 <span class="accent">AI 에이전트와 웹앱</span>을 만듭니다.</h1>
+            <p class="hero-lead">명지대학교 물리학과 이학사. 측정값에서 신호를 읽던 습관을 그대로 코드로 옮겨, 데이터 분석·LLM 에이전트·설치형 웹앱(PWA)을 기획부터 배포·검증까지 직접 만듭니다.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">프로젝트 보기</a>
+              <a class="btn btn-secondary" href="https://github.com/138707805" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <button class="btn btn-secondary" type="button" data-action="print">이력서 PDF로 저장</button>
+            </div>
+            <ul class="hero-meta" aria-label="요약 정보">
+              <li>AI Agent · LLM Applications</li>
+              <li>Data &amp; Scientific Computing</li>
+              <li>Full-Stack Web · PWA</li>
+            </ul>
+          </div>
+
+          <aside class="id-card" aria-label="프로필 요약">
+            <div class="id-top">
+              <span class="avatar" aria-hidden="true">BL</span>
+              <div>
+                <strong class="id-name">이범용</strong>
+                <span class="id-role">Beomyong Lee · AI Agent &amp; Full-Stack Builder</span>
+              </div>
+            </div>
+            <dl class="id-rows">
+              <div><dt>학력</dt><dd>명지대학교 물리학과 · 이학사</dd></div>
+              <div><dt>주력</dt><dd>AI 에이전트 · 데이터 분석 · PWA</dd></div>
+              <div><dt>배포</dt><dd>Cloudflare Pages · Workers AI · Vercel</dd></div>
+              <div><dt>연락</dt><dd><a href="mailto:lby76027108@gmail.com">lby76027108@gmail.com</a></dd></div>
+            </dl>
+            <p class="id-status"><span class="dot" aria-hidden="true"></span>AI · 데이터 · 풀스택 직무 지원 중</p>
+          </aside>
+        </div>
+
+        <div class="stats" role="list" aria-label="포트폴리오 숫자 요약">
+          <div class="stat" role="listitem"><b>09</b><span>대표 프로젝트</span></div>
+          <div class="stat" role="listitem"><b>1,000+</b><span>자동화 테스트 (각 저장소 합산)</span></div>
+          <div class="stat" role="listitem"><b>08</b><span>지금 열리는 라이브 데모</span></div>
+          <div class="stat" role="listitem"><b>05</b><span>공모전 출품 · 준비 작품</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">01 — About</p>
+            <h2 id="about-title">물리학의 습관을, 동작하는 제품으로.</h2>
+          </div>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>물리학을 공부하며 익힌 태도는 단순합니다. <strong>측정하고, 모델과 비교하고, 틀리는 조건을 먼저 확인한다.</strong> 이 습관을 소프트웨어에 그대로 가져와, 기능을 늘리기 전에 베이스라인과 수치로 비교하고 실패 경로를 먼저 설계합니다.</p>
+            <p>지금은 LLM 에이전트와 웹앱을 만듭니다. 공모전 요강·PDF처럼 비정형인 문서를 규칙과 LLM으로 검증하고, 사람이 승인하기 전에는 바깥으로 나가는 행동을 실행하지 않는 <strong>Human-in-the-Loop</strong> 구조를 즐겨 씁니다. 공개 실측 데이터로 배터리 열화를 예측하는 과학 계산 프로젝트도 함께 하고 있습니다.</p>
+            <p>모든 프로젝트는 로그인·결제 없이 바로 체험할 수 있게 배포했고, 단위 테스트와 실제 배포 주소로 확인했습니다. 아래 수치는 각 저장소의 공개된 테스트 결과와 실측 데이터에서 가져왔습니다.</p>
+          </div>
+          <ol class="focus-list" aria-label="중점 분야">
+            <li>
+              <span class="num" aria-hidden="true">01</span>
+              <div><b>AI 에이전트</b><span>도구 호출·승인 게이트·폴백을 갖춘 LLM 워크플로. LangChain Deep Agents, Gemini API, Workers AI.</span></div>
+            </li>
+            <li>
+              <span class="num" aria-hidden="true">02</span>
+              <div><b>데이터 · 과학 계산</b><span>공개 실측 데이터로 가설을 세우고, 물리 기반 특징을 설계해 베이스라인과 정량 비교합니다.</span></div>
+            </li>
+            <li>
+              <span class="num" aria-hidden="true">03</span>
+              <div><b>웹앱 · PWA</b><span>계정 없이 바로 쓰는 설치형 앱, 엣지 함수, 자동 배포 파이프라인까지 혼자 끝냅니다.</span></div>
+            </li>
+            <li>
+              <span class="num" aria-hidden="true">04</span>
+              <div><b>검증과 신뢰성</b><span>Vitest·pytest·Playwright로 회귀를 막고, 외부 API가 실패해도 규칙 엔진으로 이어지게 설계합니다.</span></div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">02 — Capabilities</p>
+            <h2 id="skills-title">만들 수 있는 것과, 쓰는 도구.</h2>
+          </div>
+          <p class="section-desc">기획 → 구현 → 테스트 → 배포 → 라이브 검증까지 1인으로 진행합니다.</p>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card">
+            <h3>AI 에이전트 · LLM</h3>
+            <p>에이전트 그래프, 도구 호출, 승인 인터럽트, 구조화된 출력, 실패 시 규칙 기반 폴백.</p>
+          </article>
+          <article class="skill-card">
+            <h3>데이터 · 과학 계산</h3>
+            <p>특징 설계, 교차검증, 통계 검정, 물리 기반 시뮬레이터와의 적합, 재현 가능한 리포트.</p>
+          </article>
+          <article class="skill-card">
+            <h3>풀스택 · PWA</h3>
+            <p>React/Vite·Next.js 화면, Cloudflare Pages Functions·Workers AI, PDF 파싱, 오프라인 저장.</p>
+          </article>
+          <article class="skill-card">
+            <h3>테스트 · 운영</h3>
+            <p>단위·통합·E2E 테스트, GitHub Actions 자동 수집·배포, Playwright 라이브 검증.</p>
+          </article>
+        </div>
+
+        <dl class="stack-table" aria-label="기술 스택">
+          <div class="stack-row">
+            <dt>Languages</dt>
+            <dd><span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">HTML / CSS</span></dd>
+          </div>
+          <div class="stack-row">
+            <dt>Frontend</dt>
+            <dd><span class="chip">React</span><span class="chip">Vite</span><span class="chip">Next.js (App Router)</span><span class="chip">Tailwind CSS</span><span class="chip">PWA</span><span class="chip">Canvas 2D</span></dd>
+          </div>
+          <div class="stack-row">
+            <dt>Backend &amp; Infra</dt>
+            <dd><span class="chip">Cloudflare Pages</span><span class="chip">Pages Functions</span><span class="chip">Workers AI</span><span class="chip">Vercel</span><span class="chip">GitHub Actions</span></dd>
+          </div>
+          <div class="stack-row">
+            <dt>AI &amp; Data</dt>
+            <dd><span class="chip">Gemini API</span><span class="chip">Anthropic API</span><span class="chip">LangChain Deep Agents</span><span class="chip">NumPy</span><span class="chip">pandas</span><span class="chip">SciPy</span><span class="chip">scikit-learn</span></dd>
+          </div>
+          <div class="stack-row">
+            <dt>Testing</dt>
+            <dd><span class="chip">Vitest</span><span class="chip">pytest</span><span class="chip">Playwright</span><span class="chip">Testing Library</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">03 — Selected Projects</p>
+            <h2 id="projects-title">직접 기획하고, 배포하고, 숫자로 확인한 프로젝트.</h2>
+          </div>
+          <p class="section-desc">카테고리로 걸러 볼 수 있습니다. 비공개 저장소는 라이브 데모로 확인할 수 있고, 요청 시 코드를 공유합니다.</p>
+        </div>
+
+        <div class="toolbar no-print">
+          <div class="filters" role="group" aria-label="프로젝트 카테고리 필터">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">전체 <span class="count">9</span></button>
+            <button class="filter" type="button" data-filter="ai" aria-pressed="false">AI Agent <span class="count">4</span></button>
+            <button class="filter" type="button" data-filter="web" aria-pressed="false">웹앱·PWA <span class="count">3</span></button>
+            <button class="filter" type="button" data-filter="data" aria-pressed="false">데이터·과학 <span class="count">1</span></button>
+            <button class="filter" type="button" data-filter="game" aria-pressed="false">게임 <span class="count">1</span></button>
+          </div>
+          <p class="filter-status" id="filter-status" role="status" aria-live="polite">9개 중 9개 표시</p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+
+          <!-- SpeakFlow -->
+          <article class="project-card" data-cat="web" data-project="speakflow">
+            <div class="card-top">
+              <span class="cat">웹앱·PWA</span>
+              <span class="status">LIVE</span>
+            </div>
+            <h3>SpeakFlow v9 <span class="en">Speaking-first English PWA</span></h3>
+            <p class="tagline">말하기 우선 한국인 맞춤 영어 학습 PWA — OPIc · TOEIC Speaking · 프리토킹</p>
+            <p class="desc">듣고, 따라 말하고, AI 코치와 대화하는 영어 학습 앱. 계정·서버 DB 없이 기록을 브라우저에 저장하고, 안드로이드 크롬의 음성 인식 문제를 MediaRecorder + Gemini STT + GainNode 그래프로 해결했습니다.</p>
+            <ul class="metrics" aria-label="핵심 수치">
+              <li><b>503</b><span>unit tests · 21 files</span></li>
+              <li><b>14일</b><span>OPIc 커리큘럼</span></li>
+              <li><b>최대 4×</b><span>마이크 자동 증폭</span></li>
+            </ul>
+            <ul class="highlights">
+              <li>마이크 → GainNode(자동 최대 4×, 수동 1.0×~6.0×) → 리미터 → MediaRecorder → Gemini STT. Web Speech 무응답 시 자동 전환, 실패하면 원본 마이크·키보드로 폴백.</li>
+              <li>OPIc 목표 등급(IM1~AL)별 5항목 루브릭·14일 커리큘럼·표현 뱅크, TOEIC Speaking 11문항, 4명의 상대와 프리토킹.</li>
+              <li>로그인·서버 DB 없음(localStorage), 설치형 PWA, 실시간 음량이 보이는 마이크 테스트 화면.</li>
+            </ul>
+            <div class="card-foot">
+              <div class="stack-tags"><span>TypeScript</span><span>React</span><span>Vite</span><span>Cloudflare Pages Functions</span><span>Gemini API</span><span>Web Audio API</span></div>
+              <div class="card-links">
+                <a class="ext" href="https://speakflow-en.pages.dev" target="_blank" rel="noopener">speakflow-en.pages.dev</a>
+                <span class="private">Private repo · 요청 시 코드 공유</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cite-Map -->
+          <article class="project-card" data-cat="ai" data-project="cite-map">
+            <div class="card-top">
+              <span class="cat">AI Agent</span>
+              <span class="status">LIVE</span>
+            </div>
+            <h3>Cite-Map <span class="en">AI Recommendation Gap &amp; Citation Explorer</span></h3>
+            <p class="tagline">AI 6곳 딴소리 지도 — AI 추천이 갈리는 이유를 인용 출처로 역산</p>
+            <p class="desc">같은 질문에 한국어 AI 6곳이 서로 다른 1위를 꼽는 16개 업종을 GenRank.com API v2 실데이터로 보여 주고, 내 사이트를 막은 AI 크롤러 점검·robots.txt 패치·다음 주 자동 대조까지 잇는 도구.</p>
+            <ul class="metrics" aria-label="핵심 수치">
+              <li><b>132</b><span>unit tests · 14 files</span></li>
+              <li><b>16 × 6</b><span>업종 × AI 서비스</span></li>
+              <li><b>561</b><span>업종 정적 사전 렌더</span></li>
+            </ul>
+            <ul class="highlights">
+              <li>6곳 합의율(1/6~5/6)·서로 다른 1위 브랜드·1위를 가른 인용 출처를 한 카드에서 비교하고, 업종 칩 1클릭으로 전환.</li>
+              <li>브랜드 이름으로 닫힌 AI 크롤러를 판독해 robots.txt Allow 패치를 복사, 이번 주 고칠 출처 1곳을 저장하면 다음 측정 주에 반영 여부를 자동 판정.</li>
+              <li>API 키는 Cloudflare Pages Secret에만 두는 11개 프록시 경로, 매주 월요일 9시 반복 .ics 알림, 1.5초 지연·오류 시 저장본 안내.</li>
+            </ul>
+            <p class="contest-line"><b>공모전</b> · GenRank 개발·영상 공모전 2027 — 개발 트랙 출품 · 심사 진행 중</p>
+            <div class="card-foot">
+              <div class="stack-tags"><span>TypeScript</span><span>React</span><span>Vite</span><span>Tailwind CSS</span><span>Cloudflare Pages Functions</span><span>GenRank API v2</span></div>
+              <div class="card-links">
+                <a class="ext" href="https://genrank-cite-map.pages.dev" target="_blank" rel="noopener">genrank-cite-map.pages.dev</a>
+                <a class="ext" href="https://github.com/138707805/genrank-cite-map" target="_blank" rel="noopener">github.com/138707805/genrank-cite-map</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cell-Scientist -->
+          <article class="project-card" data-cat="data" data-project="cell-scientist">
+            <div class="card-top">
+              <span class="cat">데이터·과학</span>
+              <span class="status mvp">PRIVATE MVP</span>
+            </div>
+            <h3>Cell-Scientist <span class="en">Battery Degradation &amp; Knee-Point Early Prediction</span></h3>
+            <p class="tagline">이차전지 열화 원인 진단 · 수명 급락(무릎) 조기 예측 · 다음 실험 조건 설계</p>
+            <p class="desc">NASA PCoE·Severson 2019 공개 배터리 데이터만으로 충방전 궤적과 dQ(V) 곡선 이동을 분석해 무릎 시점을 조기에 예측하고, 물리 열화 가설·Active DOE까지 닫힌 루프로 잇는 AI 과학자 MVP.</p>
+            <ul class="metrics" aria-label="핵심 수치">
+              <li><b>10.8%</b><span>MAPE · Ridge 29.0%</span></li>
+              <li><b>158</b><span>공개 셀 · QC 통과 129</span></li>
+              <li><b>22</b><span>pytest tests</span></li>
+            </ul>
+            <ul class="highlights">
+              <li>첫 100 사이클만으로 Leave-One-Cell-Out MAPE 10.8% (Ridge 원시 용량 29.0%), 중앙 APE 8.0%, Spearman ρ 0.925, 쌍체 Wilcoxon p = 5.5 × 10⁻⁹.</li>
+              <li>SEI 성장·리튬 석출·활성물질 손실 가설을 물리 시뮬레이터에 적합해 사후확률로 진단하고, 1RC 등가회로·EIS 저항으로 교차 확인.</li>
+              <li>C-rate × 온도별 기대 정보이득(bit)으로 다음 실험 조건 상위 3개를 추천, provenance를 포함한 Markdown·JSON 리포트.</li>
+            </ul>
+            <p class="contest-line"><b>공모전</b> · AI Co-Scientist Challenge Korea 2027 Track 2 — 사전제안서·MVP 완성, 제출 준비 중 (마감 2027-01-07)</p>
+            <div class="card-foot">
+              <div class="stack-tags"><span>Python</span><span>NumPy</span><span>pandas</span><span>SciPy</span><span>scikit-learn</span><span>pytest</span></div>
+              <div class="card-links">
+                <span class="private">Private repo · 요청 시 코드·리포트 공유</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Deadline Keeper -->
+          <article class="project-card" data-cat="ai" data-project="deadline-keeper">
+            <div class="card-top">
+              <span class="cat">AI Agent</span>
+              <span class="status">LIVE</span>
+            </div>
+            <h3>Deadline Keeper <span class="en">LangChain Deep Agents · Contest Document Assistant</span></h3>
+            <p class="tagline">공모전·제출 서류 관리 개인 비서 — 승인하기 전에는 제출하지 않습니다</p>
+            <p class="desc">공고문·정정 공지·초안이 들어올 때마다 원문과 이전 상태를 비교해 실제로 바뀐 것만 반영하고, 요구사항 대조·근거 인용·승인 카드까지 처리하는 개인 에이전트. 외부 제출은 사람이 승인하기 전에는 실행되지 않습니다.</p>
+            <ul class="metrics" aria-label="핵심 수치">
+              <li><b>22 + 13</b><span>pytest + vitest</span></li>
+              <li><b>12종</b><span>커스텀 도구 · 서브에이전트 3</span></li>
+              <li><b>8건</b><span>예시 시나리오 기록</span></li>
+            </ul>
+            <ul class="highlights">
+              <li>Deep Agents 그래프: 계획(write_todos) → 서브에이전트(task) → 커스텀 도구 → 승인 인터럽트. 행동 3·침묵 2·거절 1·보류 1·승인 실행 1건을 기록으로 재현.</li>
+              <li>본문 해시와 이전 상태 비교로 중복 공지는 침묵, 정정 공지는 실제 바뀐 3건만 반영하고 일정표에 변경 전→후를 표시.</li>
+              <li>Gemini 3.5 Flash-Lite 실호출 기록(thought_signature 보존·RPM 조절). 키가 없으면 규칙 정책 모델로 같은 그래프를 다시 실행해 테스트.</li>
+            </ul>
+            <p class="contest-line"><b>공모전</b> · 2026 LangChain Personal Agent Hackathon — 최종 제출 완료 · 결과 발표 2026-12-24</p>
+            <div class="card-foot">
+              <div class="stack-tags"><span>Python</span><span>LangChain Deep Agents</span><span>Gemini API</span><span>React</span><span>TypeScript</span><span>Cloudflare Pages</span></div>
+              <div class="card-links">
+                <a class="ext" href="https://contest-doc-agent.pages.dev" target="_blank" rel="noopener">contest-doc-agent.pages.dev</a>
+                <a class="ext" href="https://github.com/138707805/contest-doc-agent" target="_blank" rel="noopener">github.com/138707805/contest-doc-agent</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- SafeLease -->
+          <article class="project-card" data-cat="ai" data-project="safe-lease">
+            <div class="card-top">
+              <span class="cat">AI Agent</span>
+              <span class="status">LIVE</span>
+            </div>
+            <h3>SafeLease <span class="en">Rental Contract Trap Detector</span></h3>
+            <p class="tagline">안심계약 체크 — 자취·전월세 계약서 함정 판독기</p>
+            <p class="desc">계약서 PDF·텍스트에서 독소 특약과 보증금 위험을 위험·주의·안전 3단으로 판독하고, 집주인·중개사에게 그대로 보낼 수 있는 안전 특약 처방전을 만들어 주는 무료 웹 도구.</p>
+            <ul class="metrics" aria-label="핵심 수치">
+              <li><b>44</b><span>vitest tests</span></li>
+              <li><b>3단</b><span>위험 · 주의 · 안전</span></li>
+              <li><b>3종</b><span>즉시 체험 샘플</span></li>
+            </ul>
+            <ul class="highlights">
+              <li>pdfjs-dist로 특약·보증금·시세·근저당을 읽어, 선순위 채권 + 보증금 합계가 시세 70%를 넘으면 깡통전세 위험으로 판정하고 계산식을 함께 보여 줍니다.</li>
+              <li>Cloudflare Workers AI 실호출, 무료 한도·오류 시에는 규칙 엔진으로 자동 폴백. 로그인·결제·API 키 입력 없음.</li>
+              <li>항목별 근거와 원클릭 복사 가능한 안전 특약 문구, 법률 자문이 아닌 사전 점검 고지.</li>
+            </ul>
+            <p class="contest-line"><b>공모전</b> · 첫선 — 제1회 AI 창작·메이커 등단전 — 출품 준비 (마감 2027-01-31)</p>
+            <div class="card-foot">
+              <div class="stack-tags"><span>TypeScript</span><span>React</span><span>Tailwind CSS</span><span>Cloudflare Pages Functions</span><span>Workers AI</span><span>pdfjs-dist</span></div>
+              <div class="card-links">
+                <a class="ext" href="https://safe-lease-check.pages.dev" target="_blank" rel="noopener">safe-lease-check.pages.dev</a>
+                <a class="ext" href="https://github.com/138707805/safe-lease-check" target="_blank" rel="noopener">github.com/138707805/safe-lease-check</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- SubmitCheck -->
+          <article class="project-card" data-cat="ai" data-project="submitcheck">
+            <div class="card-top">
+              <span class="cat">AI Agent</span>
+              <span class="status">LIVE</span>
+            </div>
+            <h3>SubmitCheck <span class="en">Contest Submission Validator · Human-in-the-Loop</span></h3>
+            <p class="tagline">서밋체커 — 제출 전 규정·누락·감점 사전 점검기</p>
+            <p class="desc">공모전 제출물의 규격·누락·평가 조작 지시문을 PDF에서 실제로 파싱해 점검하고, Workers AI의 의미 피드백과 사람의 승인·반영(HITL)으로 고친 뒤 전/후 diff까지 재검증하는 도구.</p>
+            <ul class="metrics" aria-label="핵심 수치">
+              <li><b>79</b><span>vitest tests</span></li>
+              <li><b>8개</b><span>1차 기획서 필수 구성</span></li>
+              <li><b>3단</b><span>체험 가능 · 주의 · 불가</span></li>
+            </ul>
+            <ul class="highlights">
+              <li>pdfjs-dist로 실제 용량·쪽수·텍스트 레이어·암호화를 검사하고, 동의어 매칭으로 8개 필수 구성을 찾으며, 금지 지시문 패턴을 쪽·인용과 함께 표시합니다.</li>
+              <li>링크 닥터: http/https만 허용, 사설 IP·로컬호스트·메타데이터 주소를 DoH까지 확인해 차단, 리다이렉트 5회·15초 타임아웃·HTML 300KB 제한.</li>
+              <li>보완안 3종을 [반영]·[보류]·[직접 수정]으로 고르면 가상 수정본을 같은 규칙으로 재진단해 해소·잔여 diff를 보여 줍니다. Workers AI 실패 시 규칙 엔진 폴백.</li>
+            </ul>
+            <p class="contest-line"><b>공모전</b> · DACON 월간 해커톤: HUMAN IN THE LOOP — 1차 기획서 제출 완료 · 결과 대기</p>
+            <div class="card-foot">
+              <div class="stack-tags"><span>TypeScript</span><span>React</span><span>Tailwind CSS</span><span>Cloudflare Pages Functions</span><span>Workers AI</span><span>pdfjs-dist</span></div>
+              <div class="card-links">
+                <a class="ext" href="https://submitcheck-app.pages.dev" target="_blank" rel="noopener">submitcheck-app.pages.dev</a>
+                <a class="ext" href="https://github.com/138707805/submitcheck" target="_blank" rel="noopener">github.com/138707805/submitcheck</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Just Judo -->
+          <article class="project-card" data-cat="web" data-project="just-judo">
+            <div class="card-top">
+              <span class="cat">웹앱·PWA</span>
+              <span class="status">LIVE</span>
+            </div>
+            <h3>Just Judo News <span class="en">Judo Competition &amp; IJF Rules PWA</span></h3>
+            <p class="tagline">유도 대회 일정 &amp; IJF 최신 규칙 변경 알리미</p>
+            <p class="desc">대한유도회·IJF 공식 자료를 바탕으로 국내외 유도 대회 일정과 규칙 변경을 한눈에 보여 주고, 매일 자동으로 수집·테스트·배포되는 PWA.</p>
+            <ul class="metrics" aria-label="핵심 수치">
+              <li><b>81</b><span>unit tests</span></li>
+              <li><b>40</b><span>대회 일정 · 규칙 카드 22</span></li>
+              <li><b>매일</b><span>자동 수집 · 배포</span></li>
+            </ul>
+            <ul class="highlights">
+              <li>다가오는 대회 D-day·월별 그룹·분류 필터(전국·국제 / 지역 / 생활체육)와 빠른 키워드 검색, 종료 대회 분리.</li>
+              <li>IJF 2025~2026 규칙 변경을 기존 vs 변경 후·도장 지도 포인트·출처 링크로 비교하는 아코디언 카드 22개와 핵심 Top 5 요약.</li>
+              <li>GitHub Actions가 매일 수집→테스트→빌드→Cloudflare Pages 배포까지 수행하고, 원터치 PWA 설치를 지원합니다.</li>
+            </ul>
+            <div class="card-foot">
+              <div class="stack-tags"><span>TypeScript</span><span>React</span><span>Vite</span><span>Cloudflare Pages</span><span>GitHub Actions</span><span>Testing Library</span></div>
+              <div class="card-links">
+                <a class="ext" href="https://just-judo-news.pages.dev" target="_blank" rel="noopener">just-judo-news.pages.dev</a>
+                <a class="ext" href="https://github.com/138707805/judo-pulse" target="_blank" rel="noopener">github.com/138707805/judo-pulse</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Korean History Exam -->
+          <article class="project-card" data-cat="web" data-project="korean-history-exam">
+            <div class="card-top">
+              <span class="cat">웹앱·PWA</span>
+              <span class="status">LIVE</span>
+            </div>
+            <h3>한능검 학습 앱 <span class="en">Korean History Exam Prep PWA</span></h3>
+            <p class="tagline">한국사능력검정시험 심화 대비 문제 풀이·오답 복습</p>
+            <p class="desc">직접 만든 문항과 학습 코스로 풀고, 틀린 문제를 간격 반복으로 다시 푸는 한국사 학습 앱. 로그인 없이 브라우저에 학습 기록을 저장합니다.</p>
+            <ul class="metrics" aria-label="핵심 수치">
+              <li><b>100</b><span>직접 만든 문항</span></li>
+              <li><b>34강</b><span>학습 코스 · 카드 221장</span></li>
+              <li><b>3회</b><span>자체 모의고사</span></li>
+            </ul>
+            <ul class="highlights">
+              <li>10개 시대별 문제 풀이, 80분 실전 모의고사 타이머, 오답노트와 시대별 정답률, 1·3·7·14일 간격 반복 복습.</li>
+              <li>34강 학습 코스(스토리·사료·OX·단답 확인 퀴즈·순서 맞히기)와 221장 암기 카드, 노베이스 입문 요약.</li>
+              <li>힌트가 정답을 노출하지 않는지, 회차별 정답 분포가 고른지까지 단위 테스트로 검사합니다.</li>
+            </ul>
+            <div class="card-foot">
+              <div class="stack-tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Vercel</span><span>Vitest</span></div>
+              <div class="card-links">
+                <a class="ext" href="https://korean-history-exam-blond.vercel.app" target="_blank" rel="noopener">korean-history-exam-blond.vercel.app</a>
+                <span class="private">Private repo · 요청 시 코드 공유</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Vivi -->
+          <article class="project-card" data-cat="game" data-project="vivi">
+            <div class="card-top">
+              <span class="cat">게임</span>
+              <span class="status">LIVE</span>
+            </div>
+            <h3>비비의 찻잎 언덕 v5 <span class="en">Canvas 2D Action Platformer</span></h3>
+            <p class="tagline">주전자 요정 비비의 오리지널 2D 횡스크롤 액션 게임</p>
+            <p class="desc">적을 빨아들여 뱉거나 삼켜서 능력을 얻고 찻잎 나라 8곳을 건너는 오리지널 액션 게임. 게임 전체가 외부 라이브러리·그림 파일 없는 index.html 하나로 동작합니다.</p>
+            <ul class="metrics" aria-label="핵심 수치">
+              <li><b>116</b><span>tests · 14 files</span></li>
+              <li><b>8곳</b><span>스테이지 · 보스전</span></li>
+              <li><b>1개</b><span>단일 index.html</span></li>
+            </ul>
+            <ul class="highlights">
+              <li>빨아들이기·뱉기·삼키기 능력과 보스전, 물속·발판·미끄럼 차기·타이밍 점프대까지 조작감을 직접 튜닝.</li>
+              <li>키보드와 휴대폰 터치(십자 패드·흡입·점프)를 모두 지원하고, 세로·가로 화면과 safe-area에 대응.</li>
+              <li>캐릭터·그림·효과음·배경음악을 직접 제작. 테스트 14개 파일 116개로 조작·능력·보스·저장·모바일을 검증.</li>
+            </ul>
+            <div class="card-foot">
+              <div class="stack-tags"><span>HTML5 Canvas 2D</span><span>Vanilla JavaScript</span><span>Web Audio API</span><span>Node.js test harness</span></div>
+              <div class="card-links">
+                <a class="ext" href="https://vivi-tea-leaf-hill.pages.dev" target="_blank" rel="noopener">vivi-tea-leaf-hill.pages.dev</a>
+                <span class="private">Private repo · 요청 시 코드 공유</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section class="section" id="cases" aria-labelledby="cases-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">04 — Troubleshooting Case Studies</p>
+            <h2 id="cases-title">막힌 지점을 측정하고, 구조를 바꾼 기록.</h2>
+          </div>
+          <p class="section-desc">증상 → 원인 분리 → 해결 → 검증 순서로 정리했습니다. 두 사례 모두 라이브 데모와 테스트로 확인할 수 있습니다.</p>
+        </div>
+
+        <!-- Case 1 -->
+        <article class="case" id="case-speakflow" aria-labelledby="case1-title">
+          <p class="case-kicker">Case Study 01 · SpeakFlow</p>
+          <h3 id="case1-title">안드로이드 크롬 음성 인식 8초 타임아웃과 볼륨 저하 — MediaRecorder + Gemini STT + GainNode 전환기</h3>
+          <p class="case-summary">갤럭시 크롬에서 브라우저 기본 음성 인식이 8초 동안 무응답이었고, 서버 인식은 되지만 입력이 매우 작게 들어오는 문제가 있었습니다. 두 문제를 분리해 측정하고 녹음 그래프 자체를 바꿨습니다.</p>
+
+          <div class="flow" role="img" aria-label="녹음 파이프라인: 마이크, GainNode 증폭, DynamicsCompressorNode 리미터, MediaRecorder, /api/stt, Gemini STT">
+            <span class="flow-step">마이크</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-step">GainNode 1.0×~6.0×</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-step">DynamicsCompressor 리미터</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-step">MediaRecorder</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-step">POST /api/stt</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-step">Gemini STT</span>
+          </div>
+
+          <div class="case-grid">
+            <div class="case-block">
+              <h4>문제 · Symptom</h4>
+              <ul>
+                <li>안드로이드 크롬에서 <strong>Web Speech API가 8초 동안 아무 결과도 돌려주지 않았습니다.</strong></li>
+                <li>같은 기기에서 서버 인식(Gemini)은 성공했지만, 입력이 작게 잡혀 사용자는 “크롬이 음성 인식을 매우 작게 한다”고 느꼈습니다.</li>
+                <li>코스를 넘길 때마다 마이크 권한을 다시 허용해야 하는 문제도 함께 보고됐습니다.</li>
+              </ul>
+            </div>
+            <div class="case-block">
+              <h4>원인 분리 · Investigation</h4>
+              <ul>
+                <li>같은 마이크 입력으로 <strong>브라우저 기본 인식과 서버 인식(Gemini)을 나란히 비교하는 마이크 테스트 화면</strong>(#/mic-test)을 먼저 만들었습니다.</li>
+                <li>기기별로 경로를 나눴습니다. 안드로이드 휴대폰은 처음부터 서버 인식(MediaRecorder + /api/stt), 그 밖의 브라우저는 Web Speech를 쓰다가 <strong>4초 무응답이면 서버 인식으로 자동 전환</strong>.</li>
+                <li>입력 레벨 문제는 브라우저 API를 탓하지 않고, 녹음 전 단계의 소프트웨어 증폭으로 다뤘습니다.</li>
+              </ul>
+            </div>
+            <div class="case-block">
+              <h4>해결 · What I Built</h4>
+              <ul>
+                <li><strong>녹음 그래프:</strong> 마이크 → GainNode(자동 최대 4×, 수동 1.0×~6.0×) → DynamicsCompressorNode(threshold −8 dB, knee 6, ratio 12) → MediaStreamAudioDestinationNode → MediaRecorder.</li>
+                <li><strong>POST /api/stt:</strong> 녹음 오디오(audio/webm;codecs=opus 등, 최대 3MB)를 Gemini 네이티브 오디오 입력(inlineData)으로 보내 말한 그대로 받아쓰기. 503은 1회 재시도하고 실제 HTTP 상태로 앱의 전환을 결정합니다.</li>
+                <li><strong>안전한 폴백:</strong> AudioContext·GainNode가 없거나 suspended면 원본 마이크 스트림으로 녹음하고, MediaRecorder가 없으면 키보드 입력으로 전환합니다.</li>
+              </ul>
+            </div>
+            <div class="case-block">
+              <h4>결과 · Result</h4>
+              <ul>
+                <li>단위 테스트 <strong>503/503 통과</strong>(21개 파일), OPIc v9 E2E 7/7 mobile·desktop 통과.</li>
+                <li>실시간 음량 파형·증폭 전/후 미터·증폭 배수 배지가 있는 마이크 테스트 화면과 5초 녹음 비교 시험.</li>
+                <li>삼성 갤럭시·안드로이드 크롬·아이폰·PC별 복구 안내를 앱 안에 넣었습니다.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="case-foot">
+            <span>Stack · MediaRecorder API, Web Audio API, Gemini STT, Cloudflare Pages Functions, TypeScript · React · Vite</span>
+            <a class="ext" href="https://speakflow-en.pages.dev" target="_blank" rel="noopener">speakflow-en.pages.dev</a>
+          </div>
+        </article>
+
+        <!-- Case 2 -->
+        <article class="case" id="case-hitl" aria-labelledby="case2-title">
+          <p class="case-kicker">Case Study 02 · SubmitCheck / Deadline Keeper</p>
+          <h3 id="case2-title">비정형 공모전 요강·PDF 검증을 LLM + Human-in-the-Loop 파이프라인으로 설계하기</h3>
+          <p class="case-summary">공모전마다 다른 요강과 제출 형식, 그리고 ‘외부로 나가는 행동’을 안전하게 다루기 위해, 결정론적 규칙 엔진을 먼저 두고 LLM과 사람의 승인을 뒤에 붙인 구조를 두 작품에 적용했습니다.</p>
+
+          <div class="flow" role="img" aria-label="검증 파이프라인: PDF 파싱, 규칙 엔진, LLM 의미 판단, 사람 승인, 재검증 diff">
+            <span class="flow-step">PDF 파싱 (pdfjs-dist)</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-step">규칙 엔진</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-step">LLM 의미 판단</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-step">사람 승인 · 반영</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-step">재검증 diff</span>
+          </div>
+
+          <div class="case-grid">
+            <div class="case-block">
+              <h4>문제 · Problem</h4>
+              <ul>
+                <li>요강은 PDF·HTML·정정 공지로 흩어져 있고, 필수 구성·쪽수·용량·파일명·블라인드 규칙이 대회마다 다릅니다.</li>
+                <li>초안 PDF 안에 평가 조작 지시문이 섞여 있을 수 있고, 에이전트가 <strong>사람 승인 없이 제출·발송</strong>해서도 안 됩니다.</li>
+                <li>LLM은 그럴듯하게 틀릴 수 있으므로, 판정의 근거가 되는 규칙은 재현 가능해야 했습니다.</li>
+              </ul>
+            </div>
+            <div class="case-block">
+              <h4>설계 원칙 · Design</h4>
+              <ul>
+                <li><strong>결정론 먼저:</strong> PDF는 pdfjs-dist로 실제 파싱(쪽수·용량·암호화·텍스트 레이어), 8개 필수 구성은 동의어 매칭, 금지 지시문 패턴은 쪽·인용과 함께 탐지.</li>
+                <li><strong>LLM은 의미 판단만:</strong> Workers AI 실호출로 총평·보완 문장을 만들고, 한도 초과·오류·타임아웃이면 규칙 엔진 폴백.</li>
+                <li><strong>사람이 결정:</strong> 보완안 3종을 [반영]·[보류]·[직접 수정]으로 고르게 하고, 가상 수정본을 같은 규칙으로 재진단해 해소·잔여 diff를 표시. 운영진 큐도 [승인]·[제외]를 누른 건에만 문안을 활성화합니다.</li>
+                <li><strong>바깥으로 나가는 도구 격리:</strong> 링크 닥터는 http/https만 허용하고 사설 IP·로컬호스트·메타데이터 주소를 DoH까지 확인해 차단, 리다이렉트 5회·15초·300KB 제한.</li>
+              </ul>
+            </div>
+            <div class="case-block">
+              <h4>Deep Agents로 옮기기 · Deadline Keeper</h4>
+              <ul>
+                <li>같은 원칙을 LangChain Deep Agents 그래프로 옮겼습니다: 계획(write_todos) → 서브에이전트 3종(task) → 커스텀 도구 12종 → 승인 인터럽트.</li>
+                <li>정정 공지는 본문 해시와 이전 상태 비교로 <strong>실제 바뀐 3건만 반영</strong>하고, 중복이면 아무것도 하지 않고 이유만 기록합니다.</li>
+                <li>외부 제출 도구는 승인 카드에서 [승인]하기 전에는 실행되지 않습니다. Gemini 3.5 Flash-Lite 실호출(thought_signature 보존·RPM 조절) 기록을 남기고, 키가 없으면 규칙 정책 모델로 같은 그래프를 재현해 테스트합니다.</li>
+              </ul>
+            </div>
+            <div class="case-block">
+              <h4>결과 · Result</h4>
+              <ul>
+                <li><strong>SubmitCheck:</strong> Vitest 79, 라이브 <a class="ext" href="https://submitcheck-app.pages.dev" target="_blank" rel="noopener">submitcheck-app.pages.dev</a>. DACON 월간 해커톤 HUMAN IN THE LOOP 1차 기획서 제출.</li>
+                <li><strong>Deadline Keeper:</strong> pytest 22 + vitest 13, 예시 시나리오 8건(행동 3·침묵 2·거절 1·보류 1·승인 실행 1), 라이브 <a class="ext" href="https://contest-doc-agent.pages.dev" target="_blank" rel="noopener">contest-doc-agent.pages.dev</a>.</li>
+                <li>두 작품 모두 로그인·결제·개인 API 키 입력 없이 예시 시나리오를 바로 체험할 수 있습니다.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="case-foot">
+            <span>Stack · pdfjs-dist, Cloudflare Workers AI, Pages Functions, LangChain Deep Agents, Gemini API, Vitest · pytest</span>
+            <a class="ext" href="https://github.com/138707805/submitcheck" target="_blank" rel="noopener">github.com/138707805/submitcheck</a>
+            <a class="ext" href="https://github.com/138707805/contest-doc-agent" target="_blank" rel="noopener">github.com/138707805/contest-doc-agent</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BACKGROUND & CONTESTS -->
+    <section class="section" id="contests" aria-labelledby="contests-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">05 — Background &amp; Contests</p>
+            <h2 id="contests-title">배경과, 지금 진행 중인 공모전.</h2>
+          </div>
+          <p class="section-desc">수상 이력은 아직 없습니다. 제출을 마친 작품과 준비 중인 작품을 구분해 표기했습니다.</p>
+        </div>
+
+        <div class="bg-grid">
+          <div class="bg-side">
+            <article class="edu-card">
+              <p class="mini-label">Education</p>
+              <h3>명지대학교 자연과학대학<br>물리학과 · 이학사</h3>
+              <p class="edu-meta">2019.03 — 2025.08</p>
+              <p class="edu-note">측정·오차·모델 검증을 중심으로 한 과학적 사고를 소프트웨어 개발의 기본기로 삼고 있습니다.</p>
+            </article>
+            <article class="edu-card">
+              <p class="mini-label">How I Work</p>
+              <ul class="work-list">
+                <li>규칙으로 검증할 수 있는 것은 먼저 규칙으로. LLM은 의미 판단에.</li>
+                <li>사람이 승인하기 전에는 바깥으로 나가는 행동을 실행하지 않는다.</li>
+                <li>실패 경로(폴백)를 먼저 설계하고, 수치로 비교한다.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="table-scroll">
+            <table class="contest-table">
+              <caption class="sr-only">공모전 및 진행 상태</caption>
+              <thead>
+                <tr><th scope="col">공모전</th><th scope="col">작품</th><th scope="col">상태</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="c-name">GenRank 개발·영상 공모전 2027</span><span class="c-sub">개발 트랙 · 마감 2027-01-11</span></td>
+                  <td>Cite-Map</td>
+                  <td><span class="state submitted">출품 · 심사 진행 중</span></td>
+                </tr>
+                <tr>
+                  <td><span class="c-name">2026 LangChain Personal Agent Hackathon</span><span class="c-sub">AIFactory · 결과 발표 2026-12-24</span></td>
+                  <td>Deadline Keeper</td>
+                  <td><span class="state submitted">최종 제출 완료</span></td>
+                </tr>
+                <tr>
+                  <td><span class="c-name">DACON 월간 해커톤: HUMAN IN THE LOOP</span><span class="c-sub">1차 기획서 제출</span></td>
+                  <td>SubmitCheck</td>
+                  <td><span class="state submitted">제출 완료 · 결과 대기</span></td>
+                </tr>
+                <tr>
+                  <td><span class="c-name">AI Co-Scientist Challenge Korea 2027 · Track 2</span><span class="c-sub">마감 2027-01-07</span></td>
+                  <td>Cell-Scientist</td>
+                  <td><span class="state progress">사전제안서·MVP 완성 · 준비 중</span></td>
+                </tr>
+                <tr>
+                  <td><span class="c-name">첫선 — 제1회 AI 창작·메이커 등단전</span><span class="c-sub">마감 2027-01-31</span></td>
+                  <td>SafeLease</td>
+                  <td><span class="state prep">출품 준비</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact">
+          <div>
+            <p class="eyebrow">06 — Contact</p>
+            <h2 id="contact-title">함께 만들 기회가 있다면, 편하게 연락 주세요.</h2>
+            <p class="contact-lead">AI 에이전트 · 데이터 · 풀스택 개발 직무와 협업 제안을 기다리고 있습니다. 이 페이지는 브라우저의 인쇄 기능으로 A4 PDF 이력서처럼 저장할 수 있습니다.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:lby76027108@gmail.com">lby76027108@gmail.com</a>
+            <a class="btn btn-secondary" href="https://github.com/138707805" target="_blank" rel="noopener">github.com/138707805 <span aria-hidden="true">↗</span></a>
+            <button class="btn btn-secondary no-print" type="button" id="copy-link">링크 복사</button>
+            <button class="btn btn-secondary no-print" type="button" data-action="print">PDF로 저장</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Beomyong Lee · 이범용</span>
+      <span>Static site on Cloudflare Pages · <a href="https://github.com/138707805/beomyong-portfolio" target="_blank" rel="noopener">source</a></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

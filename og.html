@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1200, initial-scale=1">
+<title>Beomyong Lee — Portfolio OG</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: #F7F8FA;
+    color: #191F28;
+    font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, Arial, "Noto Sans KR", "Noto Sans CJK KR", "Liberation Sans", "DejaVu Sans", sans-serif;
+    padding: 64px 72px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+  .top { display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .mark {
+    width: 56px; height: 56px; border-radius: 14px; background: #1B64DA; color: #fff;
+    display: grid; place-items: center; font-family: ui-monospace, Menlo, monospace; font-weight: 700; font-size: 20px;
+  }
+  .brand strong { font-size: 24px; letter-spacing: -0.02em; }
+  .kicker { font-family: ui-monospace, Menlo, monospace; font-size: 17px; letter-spacing: 0.14em; text-transform: uppercase; color: #1B64DA; font-weight: 600; }
+  h1 { font-size: 58px; line-height: 1.22; letter-spacing: -0.035em; font-weight: 800; margin-top: 22px; }
+  h1 span { color: #1B64DA; }
+  .lead { margin-top: 18px; font-size: 24px; color: #4E5968; line-height: 1.55; }
+  .bottom { display: flex; align-items: flex-end; justify-content: space-between; border-top: 2px solid #E5E8EB; padding-top: 26px; }
+  .stats { display: flex; gap: 44px; }
+  .stat b { display: block; font-size: 36px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; }
+  .stat span { font-size: 17px; color: #4E5968; }
+  .url { font-family: ui-monospace, Menlo, monospace; font-size: 20px; color: #191F28; font-weight: 600; }
+  .bar { position: absolute; left: 0; top: 0; width: 12px; height: 630px; background: #1B64DA; }
+</style>
+</head>
+<body>
+  <div class="bar"></div>
+  <div>
+    <div class="top">
+      <div class="brand"><span class="mark">BL</span><strong>이범용 · Beomyong Lee</strong></div>
+      <span class="kicker">Portfolio · 2026</span>
+    </div>
+    <h1>물리학에서 시작해,<br>실제로 동작하는 <span>AI 에이전트와 웹앱</span>.</h1>
+    <p class="lead">AI Agent · Data &amp; Scientific Computing · Full-Stack Web / PWA</p>
+  </div>
+  <div class="bottom">
+    <div class="stats">
+      <div class="stat"><b>09</b><span>대표 프로젝트</span></div>
+      <div class="stat"><b>1,000+</b><span>자동화 테스트</span></div>
+      <div class="stat"><b>08</b><span>라이브 데모</span></div>
+    </div>
+    <span class="url">beomyong-portfolio.pages.dev</span>
+  </div>
+</body>
+</html>
