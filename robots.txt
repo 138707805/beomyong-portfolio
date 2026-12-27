@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /blind
+Disallow: /blind.html
+Disallow: /blind.pdf
 
 Sitemap: https://beomyong-portfolio.pages.dev/sitemap.xml
